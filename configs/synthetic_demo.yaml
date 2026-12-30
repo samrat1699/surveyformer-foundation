@@ -1,0 +1,21 @@
+seed: 42
+use_synthetic: true
+csv_path: data/synthetic_survey.csv
+target_col: outcome
+weight_col: wt
+psu_col: psu_id
+strata_col: strata_id
+num_cols:
+  - age
+  - bmi
+cat_cols:
+  - wealth_idx
+  - residence
+  - edu
+mice_iter: 6
+n_imputations: 3
+batch_size: 128
+epochs: 10
+lr: 0.0015
+mc_samples: 25
+n_boot: 120
